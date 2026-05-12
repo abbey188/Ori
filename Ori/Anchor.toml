@@ -1,0 +1,19 @@
+[features]
+seeds = true
+skip-lint = false
+
+[programs.localnet]
+ori = "BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3"
+
+[programs.devnet]
+ori = "BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "npm run test:ts"

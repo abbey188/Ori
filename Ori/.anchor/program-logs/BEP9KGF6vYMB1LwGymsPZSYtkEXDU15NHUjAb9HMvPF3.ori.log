@@ -1,0 +1,1558 @@
+Streaming transaction logs mentioning BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3. Confirmed commitment
+Transaction executed in slot 45:
+  Signature: 4cLugfKdwtC4AfC6yb8XcgszAtFfYF3sbN8iZTTPqq5ja2zFeu7U8nf6rukqKAUmJbRM7UwbgrYyoFtuNBBgYGVL
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: InitializeConfig
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: tTHInBOnsltldlGo2p6rTF936QmIP+uhASIm4MtMuqkIns9ypRzWyQM=
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 6972 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 45:
+  Signature: 4Zx9QdGJRCwgHQfnyppaHx4zzmXBZ2byuXM9VrNyayGDfujeUYnnZ1QQnzuQmfgQ594WKUWSfHaymVR3Rd2UhCJN
+  Status: Error processing Instruction 0: custom program error: 0x0
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: InitializeConfig
+    Program 11111111111111111111111111111111 invoke [2]
+    Allocate: account Address { address: HD2YTj1j6MKszPyMopwaetiCUzfoMfzLVfq1EH9SHRK1, base: None } already in use
+    Program 11111111111111111111111111111111 failed: custom program error: 0x0
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 4715 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 failed: custom program error: 0x0
+Transaction executed in slot 45:
+  Signature: 4RpTqNcQKiwiU581FUVhXDJc2ttu8omgPuwbSuesV3C5rvymCZbbggsWWbPyNzNnKsCQbnDSwX2jEvZatndMB7PX
+  Status: Error processing Instruction 0: custom program error: 0x1770
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: UpdateConfigAdmin
+    Program log: AnchorError thrown in programs/ori/src/instructions/update_config_admin.rs:21. Error Code: Unauthorized. Error Number: 6000. Error Message: Unauthorized.
+    Program log: Left:
+    Program log: 2AbMrLWsuWVD1QWQKzmPUXarNjiPBHbwMwKqoBAgcCuP
+    Program log: Right:
+    Program log: 7q4pXQGasQ2JzXtHbGR5sbyevcrgvcSPQRYhqeJKGcC8
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 4877 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 failed: custom program error: 0x1770
+Transaction executed in slot 46:
+  Signature: 2bgyknwR1KPu1PeGEAjXGTZcRWA3ScaSRj4L8nry3y2pg9gN3qkA7ieujJ1Fye9GTrSfshoYVaJywMFAAVjiJNYT
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: UpdateConfigAdmin
+    Program data: 8AvfCuV/0OFldlGo2p6rTF936QmIP+uhASIm4MtMuqkIns9ypRzWyXqsUsOvRW2zCodzE38no4jLMQisYG8JZ2RBMzX+qgT1AgAAAAAAAAA=
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 3479 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 46:
+  Signature: 1VEDebUC9YLiey1UmKsU2hHL6PfyHy2rWCXxCEa9KzCvUJ9GJeYB1Bt7HbJcpgnCPzKyQAbGqksQw5KhXav4VYn
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: UpdateConfigAdmin
+    Program data: 8AvfCuV/0OF6rFLDr0VtswqHcxN/J6OIyzEIrGBvCWdkQTM1/qoE9WV2UajanqtMX3fpCYg/66EBIibgy0y6qQiez3KlHNbJAwAAAAAAAAA=
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 3479 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 47:
+  Signature: 1VEDebUC9YLiey1UmKsU2hHL6PfyHy2rWCXxCEa9KzCvUJ9GJeYB1Bt7HbJcpgnCPzKyQAbGqksQw5KhXav4VYn
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: UpdateConfigAdmin
+    Program data: 8AvfCuV/0OF6rFLDr0VtswqHcxN/J6OIyzEIrGBvCWdkQTM1/qoE9WV2UajanqtMX3fpCYg/66EBIibgy0y6qQiez3KlHNbJAwAAAAAAAAA=
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 3479 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 47:
+  Signature: 3UdyCjnorr32CmACri8GFEhpKpVeMsh7MahUVJRq4Nrpwd2ZExkzbweQy74sDvDkbjXcKrkVfoXsYu7NMrtuMzj5
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: RegisterScoringEngine
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: TSPRQm65RWIBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAU3sYVj8LMg029nA4FiT2Gc73uBeF+bG0TL3/88WnJ17AW4UAmoAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 11637 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 48:
+  Signature: 3UdyCjnorr32CmACri8GFEhpKpVeMsh7MahUVJRq4Nrpwd2ZExkzbweQy74sDvDkbjXcKrkVfoXsYu7NMrtuMzj5
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: RegisterScoringEngine
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: TSPRQm65RWIBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAU3sYVj8LMg029nA4FiT2Gc73uBeF+bG0TL3/88WnJ17AW4UAmoAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 11637 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 48:
+  Signature: p4dhvw176DhYQg4wuLHrMGEJe5a16h3qnyz8rkeABCMvzFrNy3zoFAdyvAoFHeEvPiT6ZPBZ3yBwX9FntWuCqTD
+  Status: Error processing Instruction 0: custom program error: 0x1770
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: RegisterScoringEngine
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program log: AnchorError thrown in programs/ori/src/instructions/register_scoring_engine.rs:44. Error Code: Unauthorized. Error Number: 6000. Error Message: Unauthorized.
+    Program log: Left:
+    Program log: 2AbMrLWsuWVD1QWQKzmPUXarNjiPBHbwMwKqoBAgcCuP
+    Program log: Right:
+    Program log: 7q4pXQGasQ2JzXtHbGR5sbyevcrgvcSPQRYhqeJKGcC8
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 12696 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 failed: custom program error: 0x1770
+Transaction executed in slot 48:
+  Signature: 28WDKopS4h8tW6M23YPdDpyJXJMaAWjUKHsDQEsK4gBbLy8DpmT9EbfEYcBAUGv3oHukM3sWbEJ4S2yrPheE8m95
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: RegisterScoringEngine
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: TSPRQm65RWJYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWE3sYVj8LMg029nA4FiT2Gc73uBeF+bG0TL3/88WnJ17AW4UAmoAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 10137 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 49:
+  Signature: 28WDKopS4h8tW6M23YPdDpyJXJMaAWjUKHsDQEsK4gBbLy8DpmT9EbfEYcBAUGv3oHukM3sWbEJ4S2yrPheE8m95
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: RegisterScoringEngine
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: TSPRQm65RWJYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWE3sYVj8LMg029nA4FiT2Gc73uBeF+bG0TL3/88WnJ17AW4UAmoAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 10137 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 49:
+  Signature: 2NF5xmt5SNtJQuyMGW1nkM6ZVoMUWLSwbn8cT1pyiTi5X93THkA9AehGBQJHuo1JbH7Af7SNEZduPUsrrLy2GHAU
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: DeprecateScoringEngine
+    Program data: qiaHH5imz9FYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWG4UAmoAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 5954 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 50:
+  Signature: 2NF5xmt5SNtJQuyMGW1nkM6ZVoMUWLSwbn8cT1pyiTi5X93THkA9AehGBQJHuo1JbH7Af7SNEZduPUsrrLy2GHAU
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: DeprecateScoringEngine
+    Program data: qiaHH5imz9FYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWG8UAmoAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 5954 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 50:
+  Signature: 5eMeFYAD5VTZEv5MfSKWrAjpbZB1LFfRAjydpkMdfT17oFibADajrtvc8WxQ2WYHw4we5Wu9SorCaut76AcaPjqZ
+  Status: Error processing Instruction 0: custom program error: 0x1775
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program log: AnchorError thrown in programs/ori/src/instructions/issue_credential.rs:85. Error Code: ScoringEngineDeprecated. Error Number: 6005. Error Message: Scoring engine is deprecated.
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 31221 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 failed: custom program error: 0x1775
+Transaction executed in slot 50:
+  Signature: 27zkHbMUCkMbDUoLfz4DXZrTsuewvdyTcJWto1etmpavNJsZPD7URKP872cPCTbDcS7f5U4FrXU9wH6xDq1Y4LJa
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: RegisterProtocol
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: RHGgAZLGFlcCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApU7AxVdV/UcgsO6+b7dAMYuJ598eU8Kifnwdy8k2ABzAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM=
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 11958 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 51:
+  Signature: 27zkHbMUCkMbDUoLfz4DXZrTsuewvdyTcJWto1etmpavNJsZPD7URKP872cPCTbDcS7f5U4FrXU9wH6xDq1Y4LJa
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: RegisterProtocol
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: RHGgAZLGFlcCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApU7AxVdV/UcgsO6+b7dAMYuJ598eU8Kifnwdy8k2ABzAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM=
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 11958 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 51:
+  Signature: 5JX5keo3cFSiPw1paRXgCXnQLdyfdPbGmgtpJWMz9SzqaAnHrm9MTccF6R46WEWKUJzyYoaGmMRUiNQ3Xf4KSWoY
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLFD/AFDLQoZJfQfKGvxNWPQwfyb5UM+JNt5TLXm/oQD4DTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwBvFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 30778 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 52:
+  Signature: 5JX5keo3cFSiPw1paRXgCXnQLdyfdPbGmgtpJWMz9SzqaAnHrm9MTccF6R46WEWKUJzyYoaGmMRUiNQ3Xf4KSWoY
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLFD/AFDLQoZJfQfKGvxNWPQwfyb5UM+JNt5TLXm/oQD4DTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwBwFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 30778 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 52:
+  Signature: 3uvXVzNLzwfVGH95RkDfR9t39s5N7GV82S7FRo6aJNNtYVXM5p42v6DuioC6h3YJyyRBt4wx2qeoLjaqjDESK78L
+  Status: Error processing Instruction 0: custom program error: 0x1770
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program log: AnchorError thrown in programs/ori/src/instructions/issue_credential.rs:80. Error Code: Unauthorized. Error Number: 6000. Error Message: Unauthorized.
+    Program log: Left:
+    Program log: 2AbMrLWsuWVD1QWQKzmPUXarNjiPBHbwMwKqoBAgcCuP
+    Program log: Right:
+    Program log: 6FBT2CNybfEmWhXheW5PUfNvaj3WWm51dMPQxU8fAsvA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 26053 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 failed: custom program error: 0x1770
+Transaction executed in slot 52:
+  Signature: 2MQ4C5yZMkWMSYafW421tvBahPSrBYXxMiTj64U16FkJtr3XStD3ovm2E5rJPoiWh3SmS3Dbd8AGAZoBEWVNd3xY
+  Status: Error processing Instruction 0: custom program error: 0x1771
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program log: AnchorError thrown in programs/ori/src/instructions/issue_credential.rs:92. Error Code: InvalidScoreTier. Error Number: 6001. Error Message: Invalid score tier.
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 27100 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 failed: custom program error: 0x1771
+Transaction executed in slot 53:
+  Signature: 3xnhktpYcVz8NHpZyUqXWFqApDjvXroPCxWJFDi8M7BNaWy2af7kvtDeTGnEHvE7gVZRvvKT38dkJ5p9cPigasfr
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLFV4dksFoL243cZEsKs6ALY2vtIFR114Y1UQmStkDApPpyVx7q+b3ldi6y2hpzgjroC9ScOeLI4WOufmEbcEPGtAwBwFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 26658 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 53:
+  Signature: 7HBSW5oERofX8JiHdZgSS2tVWXdos6PSX5HhBijMQkuvsweihhYNZ7s8RGu23bnh6GjCLKAKRxaqoRmir2MNR4D
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLF5/yUmoYpOKEyrXKdWyF0zt/nNN/Q6k0iGQLd3M/FWNxh4dVt8kSGhIC8T3cLDrJiPsDgIsJf/Y+bF/x0G27etAwBwFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 33021 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 54:
+  Signature: 7HBSW5oERofX8JiHdZgSS2tVWXdos6PSX5HhBijMQkuvsweihhYNZ7s8RGu23bnh6GjCLKAKRxaqoRmir2MNR4D
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLF5/yUmoYpOKEyrXKdWyF0zt/nNN/Q6k0iGQLd3M/FWNxh4dVt8kSGhIC8T3cLDrJiPsDgIsJf/Y+bF/x0G27etAwBxFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 33021 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 54:
+  Signature: 4jYtke899eBsAACguyKb4JEWvbycqfp4FxKCh9Hu78XAqrwUSAPH1dwvDR7qXTsG1sWMpM8uuELUyoxn6FubxuLz
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLGFfFEpvYaA8tB45KeeU9WJWmpbgwjIaLoqR0tpQkEqY28MvApJZpkJ1FR0sLu2MdcVqK+AYLy56yLftZkLC830AwBxFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 24021 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 55:
+  Signature: 4jYtke899eBsAACguyKb4JEWvbycqfp4FxKCh9Hu78XAqrwUSAPH1dwvDR7qXTsG1sWMpM8uuELUyoxn6FubxuLz
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLGFfFEpvYaA8tB45KeeU9WJWmpbgwjIaLoqR0tpQkEqY28MvApJZpkJ1FR0sLu2MdcVqK+AYLy56yLftZkLC830AwBxFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 24021 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 55:
+  Signature: 32Suez1xF2pW6G1hem1thL3jN99ZXp1FmTcY1v2rEufhRfb94aq8HZLqfSnxCqT2mjQbNxfHuNLdeUggs67iPtgE
+  Status: Error processing Instruction 0: custom program error: 0x1779
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program log: AnchorError thrown in programs/ori/src/instructions/issue_credential.rs:143. Error Code: ActiveCredentialCapExceeded. Error Number: 6009. Error Message: Scoped active credential cap exceeded.
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 27765 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 failed: custom program error: 0x1779
+Transaction executed in slot 55:
+  Signature: 34oFsdToAS9o9ZGz7hUSBFmC4wMnfTHuX7ZyaNRHSNrDLqdjFaStJ12UcDENqGxuC4Abx2SmhVjASKpL8Eb8nHZJ
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLFntNTq+LUmFFydQUK9je5fVPaVwLaAFAgINsq6RyECPjTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwBxFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 31158 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 56:
+  Signature: 34oFsdToAS9o9ZGz7hUSBFmC4wMnfTHuX7ZyaNRHSNrDLqdjFaStJ12UcDENqGxuC4Abx2SmhVjASKpL8Eb8nHZJ
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLFntNTq+LUmFFydQUK9je5fVPaVwLaAFAgINsq6RyECPjTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwBxFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 31158 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 56:
+  Signature: 2KYEhuVPRve69iaMszAn36qbjFnQbaMtJGWs7U9tdEZd588s7cujDQYWMAXVsNqh5DkZM6vx89Uu8QzsbX7dyMTR
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: VerifyCredential
+    Program data: 8iAZdflB3NZntNTq+LUmFFydQUK9je5fVPaVwLaAFAgINsq6RyECPjTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAQEBAQEBAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 5750 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 57:
+  Signature: 2KYEhuVPRve69iaMszAn36qbjFnQbaMtJGWs7U9tdEZd588s7cujDQYWMAXVsNqh5DkZM6vx89Uu8QzsbX7dyMTR
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: VerifyCredential
+    Program data: 8iAZdflB3NZntNTq+LUmFFydQUK9je5fVPaVwLaAFAgINsq6RyECPjTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAQEBAQEBAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 5750 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 57:
+  Signature: 5bzmUG54cT877JwqSL2UY1mdsivHhMv6NRU5wHQthgo6QtW2Gk7thvByC7q8LBdDzKe1jcAd2Arwd2HxqukMx1L5
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: VerifyCredential
+    Program data: 8iAZdflB3NZntNTq+LUmFFydQUK9je5fVPaVwLaAFAgINsq6RyECPhFQw72Q5O2oPCjNfAIUi+zxLcq/D6qiVYs0yQCDWE1yAAEBAQEAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 5739 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 58:
+  Signature: 5bzmUG54cT877JwqSL2UY1mdsivHhMv6NRU5wHQthgo6QtW2Gk7thvByC7q8LBdDzKe1jcAd2Arwd2HxqukMx1L5
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: VerifyCredential
+    Program data: 8iAZdflB3NZntNTq+LUmFFydQUK9je5fVPaVwLaAFAgINsq6RyECPhFQw72Q5O2oPCjNfAIUi+zxLcq/D6qiVYs0yQCDWE1yAAEBAQEAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 5739 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 59:
+  Signature: qVcUNRmqvJiGJEcMheM7ZHzhCXhajjFQxEgxYx4HjTguvDWSq1GKy8AdWkYrn3GDAeDivGghGXfF7gxC7JDXXD2
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLGJX7JvP8KhuWLDTo1FAvip8j+/in5cdN4LExVwnKvyxTTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwBzFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 34158 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 59:
+  Signature: 4TnHxDXsNTyXEUiMFRXXDrDv1QxhqQ7PdLos3ZobAy3sdnFjcMvdsN4b11mB4R4cjDnD7uBYwqiVgWWD5GLD8bu1
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: RevokeCredential
+    Program data: f4Px6jKLkcyJX7JvP8KhuWLDTo1FAvip8j+/in5cdN4LExVwnKvyxXMUAmoAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 10118 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 60:
+  Signature: 4TnHxDXsNTyXEUiMFRXXDrDv1QxhqQ7PdLos3ZobAy3sdnFjcMvdsN4b11mB4R4cjDnD7uBYwqiVgWWD5GLD8bu1
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: RevokeCredential
+    Program data: f4Px6jKLkcyJX7JvP8KhuWLDTo1FAvip8j+/in5cdN4LExVwnKvyxXMUAmoAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 10118 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 60:
+  Signature: rDKrEmX1TgkLaqeXowsmsXWrPGqXUe6Gzpr5uHAV8AasaJ1td7GLEou96yADevFscRg9zUHJchWSNL856oCK3Yu
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: VerifyCredential
+    Program data: 8iAZdflB3NaJX7JvP8KhuWLDTo1FAvip8j+/in5cdN4LExVwnKvyxTTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAQABAQEAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 5749 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 61:
+  Signature: rDKrEmX1TgkLaqeXowsmsXWrPGqXUe6Gzpr5uHAV8AasaJ1td7GLEou96yADevFscRg9zUHJchWSNL856oCK3Yu
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: VerifyCredential
+    Program data: 8iAZdflB3NaJX7JvP8KhuWLDTo1FAvip8j+/in5cdN4LExVwnKvyxTTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAQABAQEAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 5749 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 61:
+  Signature: 5tWuUZRD6kLTXVPuiuUohckViXpi91i6dvv64A75oS3McVMH2keNRHEtzp7ve5DsA8jWVL7RRr653F6JMTYZ5jCd
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLHJn2zAPZYydfgVXBEnUeGyoods09zciz/oTigy+jU+hDTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwB0FAJqAAAAAHYUAmoAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 38659 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 62:
+  Signature: 5tWuUZRD6kLTXVPuiuUohckViXpi91i6dvv64A75oS3McVMH2keNRHEtzp7ve5DsA8jWVL7RRr653F6JMTYZ5jCd
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLHJn2zAPZYydfgVXBEnUeGyoods09zciz/oTigy+jU+hDTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwB0FAJqAAAAAHYUAmoAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 38659 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 68:
+  Signature: 3qU78HZg3p6gtAYiL3zzke33m5o7i2e89r2NrVpAvKdStAE91kJ8TDsfH6HExT9fBCHNaCUPf1iuPBt9HjzaexwY
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: VerifyCredential
+    Program data: 8iAZdflB3NbJn2zAPZYydfgVXBEnUeGyoods09zciz/oTigy+jU+hDTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAQEAAQEAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 5751 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 68:
+  Signature: 2eEGy45dhDBXsaBdGeSaoZSgbBga1shRgbBfWkJLRVBDdb5k2MdQHHitG6eaQhgMdea2tPskTdMzNNjmSnTiktCW
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLEez/oDXiKIeFn9GWFOpTN9E1tA0294yr3Nvy12p5Y+bzTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwB3FAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 41278 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 69:
+  Signature: 2eEGy45dhDBXsaBdGeSaoZSgbBga1shRgbBfWkJLRVBDdb5k2MdQHHitG6eaQhgMdea2tPskTdMzNNjmSnTiktCW
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLEez/oDXiKIeFn9GWFOpTN9E1tA0294yr3Nvy12p5Y+bzTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwB3FAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 41278 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 69:
+  Signature: 26TGwasrqkYDNbNtviiK7WR5RCVXVUYar4MkJ85NqwCNqiGAvbTseP5FzHqZh1T3R6YoLuURANGQTe82PoQAJkuX
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: 3xnOUj2XI1Aez/oDXiKIeFn9GWFOpTN9E1tA0294yr3Nvy12p5Y+bwICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgEAAAAAAAAA
+    Program data: 3cEoFyi0bgQg45rGBwxF1gKRoYoUfgKgJQDEPIMjxbbYlk9KYa1pfAABAQAAAAAAAAB3FAJqAAAAAA==
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 27030 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 70:
+  Signature: 26TGwasrqkYDNbNtviiK7WR5RCVXVUYar4MkJ85NqwCNqiGAvbTseP5FzHqZh1T3R6YoLuURANGQTe82PoQAJkuX
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: 3xnOUj2XI1Aez/oDXiKIeFn9GWFOpTN9E1tA0294yr3Nvy12p5Y+bwICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgEAAAAAAAAA
+    Program data: 3cEoFyi0bgQg45rGBwxF1gKRoYoUfgKgJQDEPIMjxbbYlk9KYa1pfAABAQAAAAAAAAB3FAJqAAAAAA==
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 27030 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 70:
+  Signature: 51aXsvmyWyfhtWU8NwboTGgs618HXqAYtfULMqvAd6E7mQfBNx5LSe9mNc4N6ywjcK3FXrMMTtprUziUkTj1wfqX
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: VerifyCredential
+    Program data: 8iAZdflB3NYez/oDXiKIeFn9GWFOpTN9E1tA0294yr3Nvy12p5Y+bzTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAQEBAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAE=
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 5753 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 71:
+  Signature: 51aXsvmyWyfhtWU8NwboTGgs618HXqAYtfULMqvAd6E7mQfBNx5LSe9mNc4N6ywjcK3FXrMMTtprUziUkTj1wfqX
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: VerifyCredential
+    Program data: 8iAZdflB3NYez/oDXiKIeFn9GWFOpTN9E1tA0294yr3Nvy12p5Y+bzTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAQEBAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAE=
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 5753 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 72:
+  Signature: 5qULkC5ojK7PawVbbkvfFR66ss8xZqMoaJpD6R2kwzETsMATFDf8rXYL5RocMFN6jGWMDx92tuABvtBmPA5aPQjA
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLF4B5x9EqdX2q212naY24oxXdsL9/nd6YFsKxBmWwov+TTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwB4FAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 29658 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 72:
+  Signature: 37WRMvpPqtETivTmzyaQMG2yhpgUgYRmmzowyEivbHj5voVAvDhKnUMCx858fCf2dpiDpaqyfrUmxZu7S7zbgYg2
+  Status: Error processing Instruction 0: custom program error: 0x1770
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: RecordOutcome
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program log: AnchorError thrown in programs/ori/src/instructions/record_outcome.rs:74. Error Code: Unauthorized. Error Number: 6000. Error Message: Unauthorized.
+    Program log: Left:
+    Program log: 2AbMrLWsuWVD1QWQKzmPUXarNjiPBHbwMwKqoBAgcCuP
+    Program log: Right:
+    Program log: B3XwNp1CSKGd1iz6zAXdMGqN9SXciypSXyMEmeToP9C6
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 18369 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 failed: custom program error: 0x1770
+Transaction executed in slot 73:
+  Signature: 3ubsFTuh5oH8ukd198pGBwbPKsThJH8i9MHMrx9tJcUGe6W4qoaUxWGvWXu3Av4q9TKbHeLUb6HVAsQq2KnoLu8c
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: RecordOutcome
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: BEXKAZctzGB4B5x9EqdX2q212naY24oxXdsL9/nd6YFsKxBmWwov+QICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAQEAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAA==
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 18896 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 73:
+  Signature: 4hf3gJhRjHtLTh5Q7yJuziZdxSWKiqLi6Zd6wbdrDashQpBVAWCSgdrfmCaxDLsww3sWPZkfRQKEY7Gm3qtRgrCm
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: RecordOutcome
+    Program data: BEXKAZctzGB4B5x9EqdX2q212naY24oxXdsL9/nd6YFsKxBmWwov+QICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAAIAAAAAAAAAAQAAAAAAAAABAAAAAAAAAA==
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 16239 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 74:
+  Signature: 4hf3gJhRjHtLTh5Q7yJuziZdxSWKiqLi6Zd6wbdrDashQpBVAWCSgdrfmCaxDLsww3sWPZkfRQKEY7Gm3qtRgrCm
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: RecordOutcome
+    Program data: BEXKAZctzGB4B5x9EqdX2q212naY24oxXdsL9/nd6YFsKxBmWwov+QICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAAIAAAAAAAAAAQAAAAAAAAABAAAAAAAAAA==
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 16239 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 74:
+  Signature: 2gXFbA27Qwuhq3HqMZE7429uwQbtmZjUJibm4a9EWUg83wUbL3zi7uAPTsBMfjiAUeyvx65BPNpwNyYjLyTuUEEJ
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLF5B64AGYIYIzg06EpbUAxaQXpsooOwO8kY5YaLA9De3jTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwB5FAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 28158 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 75:
+  Signature: 2gXFbA27Qwuhq3HqMZE7429uwQbtmZjUJibm4a9EWUg83wUbL3zi7uAPTsBMfjiAUeyvx65BPNpwNyYjLyTuUEEJ
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLF5B64AGYIYIzg06EpbUAxaQXpsooOwO8kY5YaLA9De3jTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwB5FAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 28158 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 75:
+  Signature: GkJEgZ88WDLyMM8DSbj1qon3szUtU1GUzCKLXNzBwrkQjjbpEt8aGY7UEPMksFSFjguCv6bkYH6sfKfY7BDUrq8
+  Status: Error processing Instruction 0: custom program error: 0x177b
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: RecordOutcome
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program log: AnchorError thrown in programs/ori/src/instructions/record_outcome.rs:80. Error Code: ScopeMismatch. Error Number: 6011. Error Message: Account scope mismatch.
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 17901 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 failed: custom program error: 0x177b
+Transaction executed in slot 76:
+  Signature: 4wHGuCYCk7AHK38gU32yHtNSgwPYpeAo1pXrcB1HTNWv9ugrBoSVTJvUH7qspH3b75zD4BmQ8cJyvHxZambBUpyb
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLEWucBrjoHSlUew+3o/42k07Nue0YaDjh0Lh1PE2VyP1zTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwB6FAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 29658 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 76:
+  Signature: 2DGtYhAE6PmuoYgB36iw8WYD1bA9QfodHGEqnBfQydVJ4yeJ1GFPEccJpuhGgWH1nSwz2n3W6ifpfsomoYZJnWzn
+  Status: Error processing Instruction 0: custom program error: 0x177b
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program log: AnchorError thrown in programs/ori/src/instructions/slash_credential.rs:79. Error Code: ScopeMismatch. Error Number: 6011. Error Message: Account scope mismatch.
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 17815 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 failed: custom program error: 0x177b
+Transaction executed in slot 76:
+  Signature: 47eofpT8Nwu57ikJwCRRQh3USECHLKP2rwWHuWLVe6BhfzWcHkw4LY1tYZE9Jy7iqE7scumNwAyAbdge6WRnPSoU
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SetProtocolActive
+    Program data: J2d+p3Ut52UCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA=
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 5733 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 77:
+  Signature: 47eofpT8Nwu57ikJwCRRQh3USECHLKP2rwWHuWLVe6BhfzWcHkw4LY1tYZE9Jy7iqE7scumNwAyAbdge6WRnPSoU
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SetProtocolActive
+    Program data: J2d+p3Ut52UCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA=
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 5733 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 77:
+  Signature: 39UazMZ2w9MswnHM8zS1jei7yU2JLsTCzuTVUv4yU2VTswUhNBTWXT22igZQfinNgyoP5uTg13gkiRecif7FtA1i
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLE6fQDmiBNF59xzpLeNvfLM0Bhj9LEBvc7KolwzSu8PTzTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwB6FAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 29658 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 78:
+  Signature: 39UazMZ2w9MswnHM8zS1jei7yU2JLsTCzuTVUv4yU2VTswUhNBTWXT22igZQfinNgyoP5uTg13gkiRecif7FtA1i
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLE6fQDmiBNF59xzpLeNvfLM0Bhj9LEBvc7KolwzSu8PTzTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwB7FAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 29658 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 78:
+  Signature: 2ABvCiQko9db95AvxWXLJ5gzuRknZgahFFYVSVrnet1fi5VGGhpKawK9ve7GZHJwGot9QieAXr4hS2dFiV6xjTWi
+  Status: Error processing Instruction 0: custom program error: 0x1776
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: RecordOutcome
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program log: AnchorError thrown in programs/ori/src/instructions/record_outcome.rs:69. Error Code: ProtocolInactive. Error Number: 6006. Error Message: Protocol is inactive.
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 19369 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 failed: custom program error: 0x1776
+Transaction executed in slot 78:
+  Signature: 3UxruQbrubxR3yxG72eeW21hUsEUGZsFP8FqgaeezuSqhmrQxmDEjeqzirDo1FzbpGg8FivEdzdphfWuzJryFyEm
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLHdEvYPBxXE+P0pWdeY7eqUZ0UpgqsYvRiilHqz4oPxxjTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwB7FAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 32658 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 79:
+  Signature: 3UxruQbrubxR3yxG72eeW21hUsEUGZsFP8FqgaeezuSqhmrQxmDEjeqzirDo1FzbpGg8FivEdzdphfWuzJryFyEm
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLHdEvYPBxXE+P0pWdeY7eqUZ0UpgqsYvRiilHqz4oPxxjTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwB9FAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 32658 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 79:
+  Signature: 59a8rFCC3kGMQwdjP6dkCPKQBPWu2NfH9NCu6rFfM5Pj95WGTv5wgyV93YasTrgGD2iBXxrprwg5aTa94sUWgpRy
+  Status: Error processing Instruction 0: custom program error: 0x1776
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program log: AnchorError thrown in programs/ori/src/instructions/slash_credential.rs:73. Error Code: ProtocolInactive. Error Number: 6006. Error Message: Protocol is inactive.
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 17786 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 failed: custom program error: 0x1776
+Transaction executed in slot 79:
+  Signature: v6WGmDDaWNTiNs9R2ft2K7mQwPusk5rQL8HhFeUZsViW9aEP2SB4Xy177ouXaG2fgs8XFv3eYTm4uLDXPrxN3Na
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SetProtocolActive
+    Program data: J2d+p3Ut52UCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgE=
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 5733 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 80:
+  Signature: v6WGmDDaWNTiNs9R2ft2K7mQwPusk5rQL8HhFeUZsViW9aEP2SB4Xy177ouXaG2fgs8XFv3eYTm4uLDXPrxN3Na
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SetProtocolActive
+    Program data: J2d+p3Ut52UCAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgE=
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 5733 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 80:
+  Signature: 3irBi6kRH5NRMwQ58ndXaS59K72LwiDxkko8LGWYgfTVBaRi3w8FVH7z1aRbVuvpxXVFTiTFwjEQaPXiGVr5cz1s
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLFiNdSgAfzA16DYmnET7l3E782vhhlYhbZf4+f3B3rWfDTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwB9FAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 28158 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 81:
+  Signature: 3irBi6kRH5NRMwQ58ndXaS59K72LwiDxkko8LGWYgfTVBaRi3w8FVH7z1aRbVuvpxXVFTiTFwjEQaPXiGVr5cz1s
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLFiNdSgAfzA16DYmnET7l3E782vhhlYhbZf4+f3B3rWfDTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwB9FAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 28158 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 81:
+  Signature: DViLmwRTRiRfB9jNE2rNg7BUS6MMtT6GtiVkChkPfKw4D6EY4nn3nNjXAJtQSWnS82Yn64TXRLL9fpxKX8mU7QT
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLFf6fBqGp4vCUFkGkNjwfNJfF6eyJmIycPYfey4EcV5oDTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwB9FAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 29658 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 82:
+  Signature: DViLmwRTRiRfB9jNE2rNg7BUS6MMtT6GtiVkChkPfKw4D6EY4nn3nNjXAJtQSWnS82Yn64TXRLL9fpxKX8mU7QT
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLFf6fBqGp4vCUFkGkNjwfNJfF6eyJmIycPYfey4EcV5oDTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwB+FAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 29658 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 82:
+  Signature: 5rajZJ39ka5xMG1CjqeBduJZVJVy83XGkpEwTHLxdc9vhDK8gn5rqS9sskBqkpi7VSZjTXd2bJoGee9m45RmSxvV
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLGWkRdknYD8Bf6pb59/PaGHjAsSw4NlwY9e7VXrO5wVIjTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwB+FAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 26278 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 83:
+  Signature: 5rajZJ39ka5xMG1CjqeBduJZVJVy83XGkpEwTHLxdc9vhDK8gn5rqS9sskBqkpi7VSZjTXd2bJoGee9m45RmSxvV
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLGWkRdknYD8Bf6pb59/PaGHjAsSw4NlwY9e7VXrO5wVIjTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwB+FAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 26278 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 83:
+  Signature: pFrJe4zTZMvxPkEXfez8241KE9BGsqeUDzWraGQzgtAwtBHxdt5TVjqgaFyyKkBVM7ePiGpSKPP6R4qtYiJX2UX
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: 3xnOUj2XI1BiNdSgAfzA16DYmnET7l3E782vhhlYhbZf4+f3B3rWfAICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAAEAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 22191 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 84:
+  Signature: pFrJe4zTZMvxPkEXfez8241KE9BGsqeUDzWraGQzgtAwtBHxdt5TVjqgaFyyKkBVM7ePiGpSKPP6R4qtYiJX2UX
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: 3xnOUj2XI1BiNdSgAfzA16DYmnET7l3E782vhhlYhbZf4+f3B3rWfAICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAAEAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 22191 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 84:
+  Signature: 5ZtDpkudLKRmRiL7CcsD96WGXTs3vw4v8Ay1Zp6w9Q2JQ7WGvcN7gG37C3zrtPUj8dSFPW6wfZNMFCeXn3RcoSEn
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: 3xnOUj2XI1Bf6fBqGp4vCUFkGkNjwfNJfF6eyJmIycPYfey4EcV5oAICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAQEAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 19192 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 85:
+  Signature: 5ZtDpkudLKRmRiL7CcsD96WGXTs3vw4v8Ay1Zp6w9Q2JQ7WGvcN7gG37C3zrtPUj8dSFPW6wfZNMFCeXn3RcoSEn
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: 3xnOUj2XI1Bf6fBqGp4vCUFkGkNjwfNJfF6eyJmIycPYfey4EcV5oAICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAQEAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 19192 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 85:
+  Signature: 3EUSubfGTwAxRuy4GbEz65huE9tUjpJZZPAeKQX6a1RcThhtJb3Nw4eBy8Xougt6JLLsdiXVrjqZc62JTC52eDrn
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: 3xnOUj2XI1CWkRdknYD8Bf6pb59/PaGHjAsSw4NlwY9e7VXrO5wVIgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgEAAAAAAAAA
+    Program data: 3cEoFyi0bgSUvBQL4uXGrfrgtn8nZdOxgAc48AmJG2qVu/lDqn171AABAQAAAAAAAAB/FAJqAAAAAA==
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 24030 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 86:
+  Signature: 3EUSubfGTwAxRuy4GbEz65huE9tUjpJZZPAeKQX6a1RcThhtJb3Nw4eBy8Xougt6JLLsdiXVrjqZc62JTC52eDrn
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: 3xnOUj2XI1CWkRdknYD8Bf6pb59/PaGHjAsSw4NlwY9e7VXrO5wVIgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgEAAAAAAAAA
+    Program data: 3cEoFyi0bgSUvBQL4uXGrfrgtn8nZdOxgAc48AmJG2qVu/lDqn171AABAQAAAAAAAACAFAJqAAAAAA==
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 24030 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 86:
+  Signature: 2J72W652TY5jL6oRp6qBy2Tz7gYCHKE5QjFUvGgGCC9agtCum2PJKb2shujTQs1LUXqPkDj6jmDJJi234s1ujh89
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLH+0FKVRn7L+vBzuDkaNV4euRrHSDK0ST/dRZXXdr7SlzTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwCAFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 30778 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 87:
+  Signature: 2J72W652TY5jL6oRp6qBy2Tz7gYCHKE5QjFUvGgGCC9agtCum2PJKb2shujTQs1LUXqPkDj6jmDJJi234s1ujh89
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLH+0FKVRn7L+vBzuDkaNV4euRrHSDK0ST/dRZXXdr7SlzTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwCAFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 30778 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 87:
+  Signature: 3yH2rz41PmdZ7BvWhRvN5BWVwHC8m9G3Bxgjgqo1rgtxMDHxQbBZM1mKPqTwPZhuQb94nWFTaytobZs5kAZt5oEH
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: 3xnOUj2XI1D+0FKVRn7L+vBzuDkaNV4euRrHSDK0ST/dRZXXdr7SlwICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgEAAAAAAAAA
+    Program data: 3cEoFyi0bgQwyyppfHTZ8s/CDg785Wfn0ifYTdlwWJo0Q2JI6hbHwgABAQAAAAAAAACAFAJqAAAAAA==
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 21030 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 88:
+  Signature: 3yH2rz41PmdZ7BvWhRvN5BWVwHC8m9G3Bxgjgqo1rgtxMDHxQbBZM1mKPqTwPZhuQb94nWFTaytobZs5kAZt5oEH
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: 3xnOUj2XI1D+0FKVRn7L+vBzuDkaNV4euRrHSDK0ST/dRZXXdr7SlwICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgEAAAAAAAAA
+    Program data: 3cEoFyi0bgQwyyppfHTZ8s/CDg785Wfn0ifYTdlwWJo0Q2JI6hbHwgABAQAAAAAAAACBFAJqAAAAAA==
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 21030 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 88:
+  Signature: 3UrtZdLUiMSTv7Ky7FsqNvreZoFCno9CeCBqbTnuKwRdRgYddUvstQdB6xP1X9RNEay7uHY3YreduRjWe9dysvZ6
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLHNV+QNAZJcGTR0tZ8V+svBzsngF1Xr5QG7kfGbJWEaXtDHKwI+xrnzbVjjrI/4rairMMXWU+R93oYW0qbz6Bo+AwCBFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 29278 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 89:
+  Signature: 3UrtZdLUiMSTv7Ky7FsqNvreZoFCno9CeCBqbTnuKwRdRgYddUvstQdB6xP1X9RNEay7uHY3YreduRjWe9dysvZ6
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLHNV+QNAZJcGTR0tZ8V+svBzsngF1Xr5QG7kfGbJWEaXtDHKwI+xrnzbVjjrI/4rairMMXWU+R93oYW0qbz6Bo+AwCBFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 29278 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 89:
+  Signature: 52cJxePsXMVMTfwQ4aNxxZp9xDBCvKdrCwaW9E3SzGgkcxBkUVrbC1hbcAecTQfnrbM5CFdpqmsWWjxZ4NjJaDmn
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: 3xnOUj2XI1DNV+QNAZJcGTR0tZ8V+svBzsngF1Xr5QG7kfGbJWEaXgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgEAAAAAAAAA
+    Program data: 3cEoFyi0bgR3zTkCzXfqKyaX9v7paYuZNLSHC4XpZ8I6gWCurrdNcwABAQAAAAAAAACBFAJqAAAAAA==
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 21030 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 90:
+  Signature: 52cJxePsXMVMTfwQ4aNxxZp9xDBCvKdrCwaW9E3SzGgkcxBkUVrbC1hbcAecTQfnrbM5CFdpqmsWWjxZ4NjJaDmn
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: 3xnOUj2XI1DNV+QNAZJcGTR0tZ8V+svBzsngF1Xr5QG7kfGbJWEaXgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgEAAAAAAAAA
+    Program data: 3cEoFyi0bgR3zTkCzXfqKyaX9v7paYuZNLSHC4XpZ8I6gWCurrdNcwABAQAAAAAAAACBFAJqAAAAAA==
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 21030 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 91:
+  Signature: 2AZYeY4uswUybT4jeGPXMyvHzway7Ca9bzSGYSha1mzjHqEubiSPPPPFD6UktGQ1dkQxiedTY3eA8K9ctP6DTpik
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLGrfSPtsdGLAlxSY5v+yFVvU0TMYdobHs958Gzc/JS5bEgdL/TXq+YYvcch6sZfJaWlBRmm3JHoQQWO5itl+olZAQCCFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 26657 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 91:
+  Signature: 219D7JDMxaB7We42h1MyY822QhcACKuH8Xd2o1qaauWZLNk851MtbWJ1zcvrTpF82384QoaSLXjnHQdCohgqeACW
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: 3xnOUj2XI1CrfSPtsdGLAlxSY5v+yFVvU0TMYdobHs958Gzc/JS5bAICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgEAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 20701 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 92:
+  Signature: 219D7JDMxaB7We42h1MyY822QhcACKuH8Xd2o1qaauWZLNk851MtbWJ1zcvrTpF82384QoaSLXjnHQdCohgqeACW
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: 3xnOUj2XI1CrfSPtsdGLAlxSY5v+yFVvU0TMYdobHs958Gzc/JS5bAICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgEAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 20701 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 92:
+  Signature: JSZxVLiVwgNweU3z5W8UEoSTn2YzGLhpg1fgL7RApd2BidBn2C25xTG2ofKYEJHspvukAbw6a5epRGNbJnLWBej
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLEXqvzrbaj6KX2zTbuTp02KWinTV8HjwW4msK7BQoqSuvM/wW9EakcPQeEL4wL1qy/buDofhYCE/t9Pxh14LIMiAQCCFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 25157 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 93:
+  Signature: JSZxVLiVwgNweU3z5W8UEoSTn2YzGLhpg1fgL7RApd2BidBn2C25xTG2ofKYEJHspvukAbw6a5epRGNbJnLWBej
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLEXqvzrbaj6KX2zTbuTp02KWinTV8HjwW4msK7BQoqSuvM/wW9EakcPQeEL4wL1qy/buDofhYCE/t9Pxh14LIMiAQCDFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 25157 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 93:
+  Signature: pLhhimzWyxCo3yCJwiTVtuVKVhXQPYnRKeNU1fq55WLCdMXUm2fkd7STxg1MXC8qNG5ab5eY7MroioQAgTS6Wqu
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: 3xnOUj2XI1AXqvzrbaj6KX2zTbuTp02KWinTV8HjwW4msK7BQoqSugICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgEAAAAAAAAA
+    Program data: 3cEoFyi0bgR3zTkCzXfqKyaX9v7paYuZNLSHC4XpZ8I6gWCurrdNcwECAwAAAAAAAACDFAJqAAAAAA==
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 21027 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 94:
+  Signature: pLhhimzWyxCo3yCJwiTVtuVKVhXQPYnRKeNU1fq55WLCdMXUm2fkd7STxg1MXC8qNG5ab5eY7MroioQAgTS6Wqu
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: 3xnOUj2XI1AXqvzrbaj6KX2zTbuTp02KWinTV8HjwW4msK7BQoqSugICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgEAAAAAAAAA
+    Program data: 3cEoFyi0bgR3zTkCzXfqKyaX9v7paYuZNLSHC4XpZ8I6gWCurrdNcwECAwAAAAAAAACDFAJqAAAAAA==
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 21027 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 94:
+  Signature: 2mwCmFXWj1xePVLvpYqxQwmnuAd3kHMEpWYFoin4bnkf4QKShUMUZKBFCdJZZznWo6M68pugvXWRQMGUnUMrXhbp
+  Status: Error processing Instruction 0: custom program error: 0x177e
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program log: AnchorError thrown in programs/ori/src/instructions/issue_credential.rs:110. Error Code: AuthorityBlacklisted. Error Number: 6014. Error Message: Authority is blacklisted and cannot issue new credentials.
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 22857 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 failed: custom program error: 0x177e
+Transaction executed in slot 95:
+  Signature: 2LBtwKNYt2AQ9F63jgWkrRarjA2JEzRwCXbnAjoVYd6nmjAdMPhRsE4F11ZXNYE15Zw46gs8WJE7T5MaPoJnxbfZ
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLGUh3HeWflX6XcR7Fh0GLwOKqGfDDj+LuEvJAdnG3J+bnvsGiqDjN9L2V97lVtXtIdFSsnEP7PGJMpWceY6byrtAwCEFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 30778 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 95:
+  Signature: 43LfgYQjdZhUavT28sR4xUJNgPZakwEKPcTxMLsgTRaG1URm4FXri9AMQrn86rXdwx6AvTGP1Hx3FkLsungz2pYH
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: 3xnOUj2XI1CUh3HeWflX6XcR7Fh0GLwOKqGfDDj+LuEvJAdnG3J+bgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgEAAAAAAAAA
+    Program data: 3cEoFyi0bgRbOBK+AIHwGFDyoIhKCPErGQE5ZgP4O1eu4Eci+0on1QABAQAAAAAAAACEFAJqAAAAAA==
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 19530 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 96:
+  Signature: 43LfgYQjdZhUavT28sR4xUJNgPZakwEKPcTxMLsgTRaG1URm4FXri9AMQrn86rXdwx6AvTGP1Hx3FkLsungz2pYH
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: 3xnOUj2XI1CUh3HeWflX6XcR7Fh0GLwOKqGfDDj+LuEvJAdnG3J+bgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgEAAAAAAAAA
+    Program data: 3cEoFyi0bgRbOBK+AIHwGFDyoIhKCPErGQE5ZgP4O1eu4Eci+0on1QABAQAAAAAAAACEFAJqAAAAAA==
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 19530 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 96:
+  Signature: 5bWZD2cGxGTJF8vmZLxtUkzQhmtSPMfBi7oa3MvLKGttrG539xh5vXSvK6BmdsTJ4z7KwH13GtybEL7Qf1v18D62
+  Status: Error processing Instruction 0: custom program error: 0x177f
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program log: AnchorError thrown in programs/ori/src/instructions/issue_credential.rs:115. Error Code: AuthorityFlaggedTierExceeded. Error Number: 6015. Error Message: Flagged authority cannot issue credentials above tier 1.
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 25868 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 failed: custom program error: 0x177f
+Transaction executed in slot 96:
+  Signature: 3TKZWAK1d1sv7eroa6KKcNGmiUJgJYKSs9LmTcpCGRtGUq7n54bGhzEczpm4srLBHSfQkymNviZ4j2xDcNdjZgCt
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLHOoBPGeCHUgcp3hq6q9N9mjt0jFcSYtSf/ywh1cCWe7uSPF0+fwu6XEIeAwN5CBjLQq+PtX5KwksgHsDx4PCm2AQCEFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 26657 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 97:
+  Signature: 3TKZWAK1d1sv7eroa6KKcNGmiUJgJYKSs9LmTcpCGRtGUq7n54bGhzEczpm4srLBHSfQkymNviZ4j2xDcNdjZgCt
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLHOoBPGeCHUgcp3hq6q9N9mjt0jFcSYtSf/ywh1cCWe7uSPF0+fwu6XEIeAwN5CBjLQq+PtX5KwksgHsDx4PCm2AQCFFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 26657 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 97:
+  Signature: 5xcCwiYFV6Dr36vWxNsu28fQ31mPdYGdSAMqyLQwd5JGMBpUg5D1tKHjM16UgyBoeyMDqdpwVj9fEmXB7yb6Fq3K
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLEAS4XzgFY/LF/L6LsXqs20Xfn5Kf1ThMTTOA5iFtF2EDTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwCFFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 28158 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 98:
+  Signature: 5xcCwiYFV6Dr36vWxNsu28fQ31mPdYGdSAMqyLQwd5JGMBpUg5D1tKHjM16UgyBoeyMDqdpwVj9fEmXB7yb6Fq3K
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLEAS4XzgFY/LF/L6LsXqs20Xfn5Kf1ThMTTOA5iFtF2EDTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwCFFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 28158 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 98:
+  Signature: 2TRT2HNYaAquXYJdGdKDk4diMXL7UUf8s5a7bZYAd9yrpxissGmDnYSzZeo2WRhmCZCNyqtZ1oZ1apXWDUzNDYPd
+  Status: Error processing Instruction 0: custom program error: 0x1770
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program log: AnchorError thrown in programs/ori/src/instructions/slash_credential.rs:74. Error Code: Unauthorized. Error Number: 6000. Error Message: Unauthorized.
+    Program log: Left:
+    Program log: 2AbMrLWsuWVD1QWQKzmPUXarNjiPBHbwMwKqoBAgcCuP
+    Program log: Right:
+    Program log: B3XwNp1CSKGd1iz6zAXdMGqN9SXciypSXyMEmeToP9C6
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 22783 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 failed: custom program error: 0x1770
+Transaction executed in slot 98:
+  Signature: 2fhiJvSJuXvJr8FyhBZdrxDxqmPKtLCC5evMqoqTHJo5YwffgGL5yP4TMLKFY6pbwZ3e1hBYAEQFoxi5ykQsUYFF
+  Status: Error processing Instruction 0: custom program error: 0x1773
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program log: AnchorError thrown in programs/ori/src/instructions/slash_credential.rs:72. Error Code: InvalidSlashSeverity. Error Number: 6003. Error Message: Invalid slash severity.
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 22290 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 failed: custom program error: 0x1773
+Transaction executed in slot 98:
+  Signature: 3MYFJeRSvv5JnRAUUA7hqfhXWR6VPfwbCL9XsY5ZAYsobvTZrWtGf5AVVi4PJ9vhLr3GS4EbXPzVq8buwRN1zGSy
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLEZzlQ5nlGAvZB/YQE5fpiW+xL9+kgecrVpVRm+BUVCoCRQZMKqxkeaO8g6TLcYYvvpzqJJxX5Ay/J9vv7vWBHhAwCFFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 28158 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 99:
+  Signature: 3MYFJeRSvv5JnRAUUA7hqfhXWR6VPfwbCL9XsY5ZAYsobvTZrWtGf5AVVi4PJ9vhLr3GS4EbXPzVq8buwRN1zGSy
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLEZzlQ5nlGAvZB/YQE5fpiW+xL9+kgecrVpVRm+BUVCoCRQZMKqxkeaO8g6TLcYYvvpzqJJxX5Ay/J9vv7vWBHhAwCGFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 28158 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 99:
+  Signature: 5vpaHr1khs9jXntuzvv77UKAQq3qmr8eR3nGSGEojwS3rtdaPH2a8yHxx7wjkWkWciqwkGsnhPjbjZTCNJB4wKXM
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLGMxtMsfSEzAcGItZLE4+6kLVRA8e019OqwuTF39Iv5KsV6T9pJ8G9vjWeqCCkMZThRK85yEnjxUNdRLZfjA780AwCGFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 25521 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 100:
+  Signature: 5vpaHr1khs9jXntuzvv77UKAQq3qmr8eR3nGSGEojwS3rtdaPH2a8yHxx7wjkWkWciqwkGsnhPjbjZTCNJB4wKXM
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLGMxtMsfSEzAcGItZLE4+6kLVRA8e019OqwuTF39Iv5KsV6T9pJ8G9vjWeqCCkMZThRK85yEnjxUNdRLZfjA780AwCGFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 25521 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 100:
+  Signature: 5RYZ8wGdCqvgFRqjcYQcN1ESJyrEb1wm2eySVRzdhwHUBWDhcDQfmNsthVFXTctmErGFKva6DKUHgjufPY5aPzB4
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLElFReBUrJRoTo54Lw9dk7h3324CdfYPqjWRpmaqI2e7k0eCtofz7AjeYcMDzoNplLG+kmKuQaAf8hZyCLrqnouAwCGFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 25521 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 101:
+  Signature: 5RYZ8wGdCqvgFRqjcYQcN1ESJyrEb1wm2eySVRzdhwHUBWDhcDQfmNsthVFXTctmErGFKva6DKUHgjufPY5aPzB4
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLElFReBUrJRoTo54Lw9dk7h3324CdfYPqjWRpmaqI2e7k0eCtofz7AjeYcMDzoNplLG+kmKuQaAf8hZyCLrqnouAwCHFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 25521 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 101:
+  Signature: 3UrmbBDC5eXQpVEjLWNE8khyduzhjxbHAgH9zHGkk2pxroTNahcWu6L2wjnzZ93gK2jiwZFgNxHhaD63ddeczTEy
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: RevokeCredential
+    Program data: f4Px6jKLkcwZzlQ5nlGAvZB/YQE5fpiW+xL9+kgecrVpVRm+BUVCoIcUAmoAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 10118 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 102:
+  Signature: 3UrmbBDC5eXQpVEjLWNE8khyduzhjxbHAgH9zHGkk2pxroTNahcWu6L2wjnzZ93gK2jiwZFgNxHhaD63ddeczTEy
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: RevokeCredential
+    Program data: f4Px6jKLkcwZzlQ5nlGAvZB/YQE5fpiW+xL9+kgecrVpVRm+BUVCoIcUAmoAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 10118 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 102:
+  Signature: 4KTJEWy4pU41o1tmNrrn54oZXJzBQNFB6HuanSMuJyPmL42jwq8CEiBBk5edJ7qD8jX1NTJa6TXrnk96fPEadyX9
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLGXRvHX9+t+b+sDv/fbnUhA81c8MJ48WbPZ7Nk+rQNMnG/ADDnBxgoRYBn6BpYDVImx5c4gOWPKndT7bXV5BtXwAwCHFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 27021 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 103:
+  Signature: 4KTJEWy4pU41o1tmNrrn54oZXJzBQNFB6HuanSMuJyPmL42jwq8CEiBBk5edJ7qD8jX1NTJa6TXrnk96fPEadyX9
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLGXRvHX9+t+b+sDv/fbnUhA81c8MJ48WbPZ7Nk+rQNMnG/ADDnBxgoRYBn6BpYDVImx5c4gOWPKndT7bXV5BtXwAwCIFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 27021 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 103:
+  Signature: 4tFJMiHPH4EpjCowjc4ch7LtRJoYd6XmqhKsp2ECuLU6C5qBBW7sJdVTo5etVVAShvA7V54eJf5wePsVwFevTzcJ
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLEpYIf6849PR9o6iuxVCXhR1sXeTh2bCs/0iDNsW6rH7i1nvCKscXtSp50Cl2HkBIz84P0lnB+RCV2vQ9AdbdQxAwCIFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 27778 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 104:
+  Signature: 4tFJMiHPH4EpjCowjc4ch7LtRJoYd6XmqhKsp2ECuLU6C5qBBW7sJdVTo5etVVAShvA7V54eJf5wePsVwFevTzcJ
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLEpYIf6849PR9o6iuxVCXhR1sXeTh2bCs/0iDNsW6rH7i1nvCKscXtSp50Cl2HkBIz84P0lnB+RCV2vQ9AdbdQxAwCIFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 27778 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 104:
+  Signature: 2LpuNETyF8pmj3g57msfqu3ZTFaED9EUMS5xtHpitaMtwjFC6fADQ9PmzCFEgLUtjMKLxYYNxistXx2UawMVG1ww
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLHvXjXhD9C4nyT8KajJAaramFRCpYwrxEGCIjDZMGh96kklPBq9IHLHSBnpUFzklV05MpHzhr3gAppxQciyPCvPAwCIFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 25141 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 105:
+  Signature: 2LpuNETyF8pmj3g57msfqu3ZTFaED9EUMS5xtHpitaMtwjFC6fADQ9PmzCFEgLUtjMKLxYYNxistXx2UawMVG1ww
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLHvXjXhD9C4nyT8KajJAaramFRCpYwrxEGCIjDZMGh96kklPBq9IHLHSBnpUFzklV05MpHzhr3gAppxQciyPCvPAwCIFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 25141 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 105:
+  Signature: V1xXitMLaswJx2N3fME3tpsprDvKYHgw4US9nkRRj3h1uLVqBQey16MLLwPHnWAqSgp9MpeK4GaQ5BbAtkRbxiP
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLE4sS0XplbtEmkYd+cN+Ldyxwxa8ladNxl9fSdPYGwqW+Zs8gAU84mlph03yt/QIGtPty4IKeqJtPZBi3W7VV8aAwCIFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 23641 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 106:
+  Signature: V1xXitMLaswJx2N3fME3tpsprDvKYHgw4US9nkRRj3h1uLVqBQey16MLLwPHnWAqSgp9MpeK4GaQ5BbAtkRbxiP
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLE4sS0XplbtEmkYd+cN+Ldyxwxa8ladNxl9fSdPYGwqW+Zs8gAU84mlph03yt/QIGtPty4IKeqJtPZBi3W7VV8aAwCJFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 23641 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 106:
+  Signature: rDhDCnioVrXtk2aBuMCZnCoiHp7CHwN6HBRf5qvajroRDZ37oar3aXiHueTANTjpWZtRqz1YF7FPeMjrNSBAShH
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: 3xnOUj2XI1ApYIf6849PR9o6iuxVCXhR1sXeTh2bCs/0iDNsW6rH7gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgEAAAAAAAAA
+    Program data: 3cEoFyi0bgSlEW5ZcBelszyJN0kRhiYcADT0+cdB6Ninl8vMiT7YjAABAQAAAAAAAACJFAJqAAAAAA==
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 21030 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 107:
+  Signature: rDhDCnioVrXtk2aBuMCZnCoiHp7CHwN6HBRf5qvajroRDZ37oar3aXiHueTANTjpWZtRqz1YF7FPeMjrNSBAShH
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: SlashCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: 3xnOUj2XI1ApYIf6849PR9o6iuxVCXhR1sXeTh2bCs/0iDNsW6rH7gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgEAAAAAAAAA
+    Program data: 3cEoFyi0bgSlEW5ZcBelszyJN0kRhiYcADT0+cdB6Ninl8vMiT7YjAABAQAAAAAAAACJFAJqAAAAAA==
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 21030 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 107:
+  Signature: 5ca3sgJrhxsgHbwenE98p1FgvyAY9BiLjXyM4NxYm7EJa3HKEEaL3daqSgNV5esajn8Dfeq8obS337BcaoMCS43E
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLHwW4Q6yMUBVzn/BOraMl4V6wcyh8cIKUgNxOIMLWYOR/BNjokQV1P0Wrw/Z3R4vvh0laahA+9/5IPNr98By2abAwCJFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 23641 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 108:
+  Signature: 5ca3sgJrhxsgHbwenE98p1FgvyAY9BiLjXyM4NxYm7EJa3HKEEaL3daqSgNV5esajn8Dfeq8obS337BcaoMCS43E
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLHwW4Q6yMUBVzn/BOraMl4V6wcyh8cIKUgNxOIMLWYOR/BNjokQV1P0Wrw/Z3R4vvh0laahA+9/5IPNr98By2abAwCKFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 23641 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 108:
+  Signature: 2w3J8CcL1y5SDughAD5n6VbfcFoomSL9HfhGsahBVUjCgn36P16vJGzKusCssmqsFZ4bf56aQXevY1BM9MvBnFnK
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLE1whxe/8GgNh3tUzl/y/xHfTwZt9JTUZgCc2Z8xuj0BzTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwCKFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 28158 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 109:
+  Signature: 2w3J8CcL1y5SDughAD5n6VbfcFoomSL9HfhGsahBVUjCgn36P16vJGzKusCssmqsFZ4bf56aQXevY1BM9MvBnFnK
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLE1whxe/8GgNh3tUzl/y/xHfTwZt9JTUZgCc2Z8xuj0BzTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwCKFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 28158 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 109:
+  Signature: 451jhuPVy5qTgsWR1YkKzvLbsy2ND87wPTKacWMpZduEG4eaKje146YrH3JCKsGLwkUgzoapMFntbHNZpepqpoK8
+  Status: Error processing Instruction 0: custom program error: 0x177a
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: RevokeCredential
+    Program log: AnchorError thrown in programs/ori/src/instructions/revoke_credential.rs:47. Error Code: AuthorityMismatch. Error Number: 6010. Error Message: Authority hash mismatch.
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 9286 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 failed: custom program error: 0x177a
+Transaction executed in slot 109:
+  Signature: 3B1kqw7BNGfH2WQQvW6Bz6zkKRGJgayjbouKnpkTQdufB5v5Sb4jBTGQNGMzU5E3xw6QKKZqpu24geNDUhWwRjFv
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: RevokeCredential
+    Program data: f4Px6jKLkcw1whxe/8GgNh3tUzl/y/xHfTwZt9JTUZgCc2Z8xuj0B4oUAmoAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 10118 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 110:
+  Signature: 3B1kqw7BNGfH2WQQvW6Bz6zkKRGJgayjbouKnpkTQdufB5v5Sb4jBTGQNGMzU5E3xw6QKKZqpu24geNDUhWwRjFv
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: RevokeCredential
+    Program data: f4Px6jKLkcw1whxe/8GgNh3tUzl/y/xHfTwZt9JTUZgCc2Z8xuj0B4sUAmoAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 10118 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 110:
+  Signature: 5zDThSd4Nof7WG3mMNk9Sq6nUxN5D89LiipJHfQuT8KLtE2JdoCZeiNLjp5Vzfc9KNyGZhLVUohssUrktQG2apGt
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLGEjg74qxqgKIfFlU1oHd7S7LX1ybVoo+ZNGm1TsNnfKTTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwCLFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 28158 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success
+Transaction executed in slot 111:
+  Signature: 5zDThSd4Nof7WG3mMNk9Sq6nUxN5D89LiipJHfQuT8KLtE2JdoCZeiNLjp5Vzfc9KNyGZhLVUohssUrktQG2apGt
+  Status: Ok
+  Log Messages:
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 invoke [1]
+    Program log: Instruction: IssueCredential
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program data: wtgcn1kdSLGEjg74qxqgKIfFlU1oHd7S7LX1ybVoo+ZNGm1TsNnfKTTGD18xz4rl7CmnAgj8e6WjEWVPejgUqP1lT2R2OCeDAwCLFAJqAAAAAAAAAAAAAAAA
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 consumed 28158 of 200000 compute units
+    Program BEP9KGF6vYMB1LwGymsPZSYtkEXDU15NHUjAb9HMvPF3 success

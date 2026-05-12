@@ -1,0 +1,21 @@
+[package]
+name = "ori"
+version = "0.1.0"
+description = "Ori delegated agent reputation credential protocol"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "ori"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+idl-build = ["anchor-lang/idl-build"]
+default = []
+
+[dependencies]
+anchor-lang = { version = "0.32.1", features = ["init-if-needed"] }
+solana-sha256-hasher = "2.3.0"

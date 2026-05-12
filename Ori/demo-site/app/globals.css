@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand palette */
+  --color-brand:     #014CDC;
+  --color-offwhite:  #F2F7FF;
+  --color-navy:      #00091E;
+  --color-surface:   #010E32;
+  --color-surface-2: #011A4A;
+  --color-border:    #032D7A;
+  --color-muted:     #6B90C8;
+
+  /* Tier colors */
+  --color-tier-0: #2E5099;
+  --color-tier-1: #014CDC;
+  --color-tier-2: #4C9FFF;
+  --color-tier-3: #F2F7FF;
+
+  /* Semantic */
+  --color-valid:   #22c55e;
+  --color-slashed: #ef4444;
+  --color-warning: #f59e0b;
+
+  /* Fonts — variables set by next/font */
+  --font-display: var(--font-display-var), "Cormorant Garamond", Georgia, serif;
+  --font-body:    var(--font-body-var), "Montserrat", system-ui, sans-serif;
+  --font-mono:    var(--font-mono-var), "Geist Mono", ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #00091E;
+  color: #F2F7FF;
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Float animation for hero card */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-12px); }
+}
+
+/* Pulsing dot */
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.4; }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-pulse-dot {
+  animation: pulse-dot 2s ease-in-out infinite;
+}

@@ -1,0 +1,23 @@
+pub mod deprecate_scoring_engine;
+pub mod initialize_config;
+pub mod issue_credential;
+pub mod record_outcome;
+pub mod register_protocol;
+pub mod register_scoring_engine;
+pub mod revoke_credential;
+pub mod set_protocol_active;
+pub mod slash_credential;
+pub mod update_config_admin;
+pub mod verify_credential;
+
+pub use deprecate_scoring_engine::*;
+pub use initialize_config::*;
+pub use issue_credential::*;
+pub use record_outcome::*;
+pub use register_protocol::*;
+pub use register_scoring_engine::*;
+pub use revoke_credential::*;
+pub use set_protocol_active::*;
+pub use slash_credential::*;
+pub use update_config_admin::*;
+pub use verify_credential::*;
